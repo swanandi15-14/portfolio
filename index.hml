@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>My Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+        }
+        nav {
+            background-color: #333;
+            padding: 10px;
+            text-align: center;
+            position: sticky;
+            top: 0;
+        }
+        nav a {
+            color: white;
+            margin: 0 15px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+        nav a:hover {
+            text-decoration: underline;
+        }
+        section {
+            padding: 20px;
+        }
+        img {
+            display: block;
+            margin: auto;
+        }
+    </style>
+</head>
+
+<body>
+
+<!-- Navigation Bar -->
+<nav>
+    <a href="#about">About</a>
+    <a href="#skills">Skills</a>
+    <a href="#education">Education</a>
+    <a href="#strength">Strengths</a>
+    <a href="#contact">Contact</a>
+    <a href="#summary">Summary</a>
+</nav>
+
+<hr>
+
+<header>
+    <h1>Swanandi Madhukar Ghuge</h1>
+    <p>First-Year Computer Engineering Student</p>
+</header>
+
+<img src="me.jpg" class="profile-pic">
+
+<hr>
+
+<section id="about">
+    <h2>About Me</h2>
+    <ul>
+        <li>First-year Computer Engineering student with a strong interest in Software Development and Problem Solving.</li>
+        <li>I am currently learning programming fundamentals and building small projects to improve my skills.</li>
+
+    </ul>
+</section>
+
+<hr>
+
+<section id="skills">
+    <h2>Skills</h2>
+    <ul>
+        <li>Problem-solving</li>
+        <li>Logical thinking</li>
+        <li>Teamwork</li>
+        <li>Basic technical communication</li>
+    </ul>
+</section>
+
+<hr>
+
+<section id="education">
+    <h2>Education</h2>
+    <ul>
+        <li>B.Tech — Computer Engineering (1st Year)</li>
+        <li>Zeal College of Engineering and Research, Pune</li>
+    </ul>
+</section>
+
+<hr>
+
+<section id="strength">
+    <h2>Strengths</h2>
+    <ul>
+        <li>Strong communication skills</li>
+        <li>Positive attitude</li>
+        <li>Hardworking</li>
+        <li>Time management</li>
+    </ul>
+</section>
+
+<hr>
+
+<section id="contact">
+    <h2>Contact</h2>
+    <ul>
+        <li>Email: swanandighuge5@gmail.com</li>
+        <li>Phone: 9021794658</li>
+    </ul>
+</section>
+
+<hr>
+
+<section id="summary">
+    <h2>Summary</h2>
+    <ul>
+        <li>
+            Motivated and hardworking student with strong communication skills and the ability to learn quickly,seeking an opportunity to apply my knowledge and devlop professional experience.
+        </li>
+    </ul>
+</section>
+
+<hr>
+
+<footer>
+    <p>© 2026 Swanandi Madhukar Ghuge</p>
+</footer>
+
+</body>
+</html>

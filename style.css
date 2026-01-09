@@ -1,0 +1,128 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Times New Roman", Times, serif;
+    background-color: #f4f6f8;
+    color: #333;
+    line-height: 1.6;
+}
+
+/* ===== Navigation Bar ===== */
+nav {
+    background-color: #0a2540;
+    padding: 14px 0;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+nav a {
+    color: #ffffff;
+    margin: 0 18px;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 15px;
+    letter-spacing: 0.5px;
+}
+
+nav a:hover {
+    color: #00d4ff;
+}
+
+/* ===== Header ===== */
+header {
+    text-align: center;
+    padding: 40px 20px;
+    background-color: #ffffff;
+}
+
+header h1 {
+    font-size: 32px;
+    color: #0a2540;
+}
+
+header p {
+    font-size: 18px;
+    color: #555;
+    margin-top: 8px;
+}
+
+/* ===== Profile Image ===== */
+/* ===== Profile Image (Clear & Not Compressed) ===== */
+.profile-pic {
+    display: block;
+    margin: 30px auto;
+    max-width: 260px;        /* controls size */
+    width: 100%;
+    height: auto;           /* maintains original ratio */
+    border-radius: 12px;    /* use 50% if you want circle */
+    border: 4px solid #0a2540;
+    object-fit: cover;      /* prevents stretching */
+}
+
+/* ===== Section Styling ===== */
+section {
+    background-color: #ffffff;
+    margin: 25px auto;
+    padding: 25px 40px;
+    width: 85%;
+    border-radius: 10px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.05);
+}
+
+section h2 {
+    color: #0a2540;
+    font-size: 22px;
+    margin-bottom: 15px;
+    border-left: 5px solid #00d4ff;
+    padding-left: 12px;
+}
+
+section ul {
+    margin-left: 20px;
+}
+
+section ul li {
+    margin-bottom: 10px;
+    font-size: 16px;
+}
+
+/* ===== Contact Section ===== */
+#contact ul li {
+    list-style: none;
+    font-size: 16px;
+}
+
+/* ===== Footer ===== */
+footer {
+    text-align: center;
+    padding: 15px;
+    background-color: #0a2540;
+    color: #ffffff;
+    margin-top: 30px;
+}
+
+/* ===== Responsive Design ===== */
+@media (max-width: 768px) {
+    section {
+        width: 95%;
+        padding: 20px;
+    }
+
+    nav a {
+        margin: 0 10px;
+        font-size: 14px;
+    }
+
+    header h1 {
+        font-size: 26px;
+    }
+    /* Fix anchor link offset for sticky navbar */
+section {
+    scroll-margin-top: 90px;  /* height of navbar */
+}
+}
